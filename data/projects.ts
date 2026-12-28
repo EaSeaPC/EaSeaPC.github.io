@@ -72,227 +72,11 @@ export const projectCategories: Array<"All" | ProjectCategory> = [
 
 export const projects: Project[] = [
   {
-    slug: "slowgold",
-    title: "SlowGold",
-    subtitle:
-      "A time-bending 2D action-platformer built for GMTK Game Jam 2026.",
-    summary:
-      "A six-person jam entry where time is the weapon and enemies are the ammunition: slow the room, freeze a target, grab it, and slingshot it into hazards or other enemies.",
-    dates: "Jul 2026",
-    year: "2026",
-    category: "Games",
-    ai: true,
-    team: true,
-    tech: ["Godot 4.7", "GDScript", "HTML5", "Game Design"],
-    links: [
-      {
-        label: "Play in browser",
-        href: "https://evilcultist.itch.io/slowgold",
-        kind: "demo",
-      },
-      {
-        label: "GitHub",
-        href: "https://github.com/ka1rav6/gmtk-26",
-        kind: "code",
-      },
-      {
-        label: "GMTK 2026 entry",
-        href: "https://itch.io/jam/gmtk-jam-2026/rate/4829640",
-      },
-    ],
-    cover: {
-      type: "image",
-      src: "/projects/slowgold/cover.webp",
-      alt: "SlowGold key art for the GMTK Game Jam 2026 entry",
-    },
-    media: [
-      {
-        type: "image",
-        src: "/projects/slowgold/screenshot-01.webp",
-        alt: "SlowGold gameplay screenshot from the GMTK 2026 jam build",
-        caption: "Gameplay from the jam build",
-      },
-      {
-        type: "image",
-        src: "/projects/slowgold/screenshot-02.webp",
-        alt: "SlowGold level layout with platforms and hazards",
-        caption: "Platforms, hazards, and vertical routes",
-      },
-      {
-        type: "image",
-        src: "/projects/slowgold/screenshot-03.webp",
-        alt: "SlowGold combat encounter with enemies and environment art",
-        caption: "An enemy encounter in the hand-drawn world",
-      },
-      {
-        type: "image",
-        src: "/projects/slowgold/screenshot-04.webp",
-        alt: "Later SlowGold level with a dense platforming section",
-        caption: "A later level from the jam build",
-      },
-    ],
-    sections: [
-      {
-        title: "Overview",
-        body: [
-          "SlowGold is a 2D action-platformer built with a six-person team for GMTK Game Jam 2026. The hook is simple: time is a resource, and every enemy is potential ammunition.",
-          "You move, wall-jump, and fight through 13 levels, but the interesting choices come from Power Mode. Activating it drops the whole room to 10% speed, then lets you mark enemies for a countdown, grab them, and slingshot them into hazards or each other.",
-        ],
-      },
-      {
-        title: "Time as a resource",
-        bullets: [
-          "Power Mode slows selectable enemies, bullets, platforms, and saws to 10% while draining Elixir; Elixir regenerates when the mode is off.",
-          "Left-clicking an enemy in Power Mode freezes it on a countdown. Frozen enemies can be right-click-dragged and released as a slingshot projectile.",
-          "The grab key picks up the nearest enemy so it can be carried and released independently of the time-slow throw.",
-          "Laser enemies can be turned against the rest of the room, and every level runs against a 100-second clock.",
-        ],
-      },
-      {
-        title: "Enemies and level systems",
-        bullets: [
-          "Five enemy archetypes: basic melee, gunner, sniper, laser, and long laser. Crates are grabbable objects that can be thrown.",
-          "Thirteen playable levels mix static and moving platforms, selectable platforms, locked portals, saws, killzones, spawners, and destroyable geometry.",
-          "Enemies inherit from a shared generic_enemy.gd base class and stay dormant until the player enters an activation area.",
-          "Platform, saw, and enemy motion is driven in code; the HUD, level timer, and portal requirements are shared across levels.",
-        ],
-      },
-      {
-        title: "Architecture",
-        bullets: [
-          "Godot 4.7 with GDScript, using a mobile renderer and pixel-snapped 2D rendering for the hand-drawn art.",
-          "A Global autoload singleton owns power mode, elixir, score, kill count, level transitions, and the timer.",
-          "Physics layers separate the player, world, bullets, enemies, killzones, and pass-through platforms.",
-          "The same project exports to HTML5 for the browser build and Windows for download.",
-        ],
-      },
-      {
-        title: "Jam build",
-        body: [
-          "The game was made for GMTK Game Jam 2026 and submitted by a six-person team in the final hours. The build includes a start menu, level select, how-to-play overlay, options, pause and death screens, and a browser export.",
-          "It is a prototype rather than a polished release, but the loop is complete: each level asks you to read a room, spend Elixir at the right moment, and turn the enemies' own hazards against them.",
-        ],
-      },
-    ],
-    results: [
-      { value: "6", label: "person team" },
-      { value: "13", label: "playable levels" },
-      { value: "10%", label: "time scale" },
-      { value: "HTML5", label: "browser build" },
-    ],
-  },
-  {
-    slug: "procedural-noise-textures",
-    title: "Procedural Noise & Textures",
-    subtitle:
-      "Real-time Perlin noise, fBm materials, terrain, and a spectral analysis harness.",
-    summary:
-      "A real-time OpenGL implementation of Ken Perlin's noise pipeline: value, Perlin, and simplex noise with fBm/turbulence materials, displaced terrain, bump mapping, and an experiment harness that measures spectral behaviour and render cost.",
-    dates: "Monsoon 2026",
-    year: "2026",
-    category: "Graphics",
-    ai: false,
-    team: true,
-    tech: ["OpenGL 3.3", "C++", "GLSL", "GLFW", "GLM", "Dear ImGui"],
-    links: [
-      {
-        label: "GitHub",
-        href: "https://github.com/karanveer24294/CG-Project",
-        kind: "code",
-      },
-    ],
-    cover: {
-      type: "image",
-      src: "/projects/procedural-noise-textures/demo1.png",
-      alt: "Material gallery demo showing procedural marble, wood, cloud, and stone materials",
-    },
-    media: [
-      {
-        type: "image",
-        src: "/projects/procedural-noise-textures/demo1.png",
-        alt: "Material gallery with marble, wood, cloud spheres, a stone cube, and a brick wall",
-        caption: "Demo 1: material gallery (marble, wood, cloud, stone, brick)",
-      },
-      {
-        type: "image",
-        src: "/projects/procedural-noise-textures/demo2.png",
-        alt: "Procedural fBm terrain with height colouring and atmospheric fog",
-        caption: "Demo 2: fBm terrain with height/slope colouring and fog",
-      },
-      {
-        type: "image",
-        src: "/projects/procedural-noise-textures/demo3.png",
-        alt: "Noise laboratory view showing a procedural noise field",
-        caption: "Demo 3: noise laboratory (base noise, fBm, turbulence, warp)",
-      },
-      {
-        type: "image",
-        src: "/projects/procedural-noise-textures/demo4.png",
-        alt: "Bump-mapped object lit with procedural noise perturbation",
-        caption: "Demo 4: bump mapping and animated perturbed normals",
-      },
-    ],
-    sections: [
-      {
-        title: "Overview",
-        body: [
-          "A course project for Computer Graphics (Monsoon 2026), built with Karanveer Singh. The goal was to implement Ken Perlin's An Image Synthesizer pipeline in real time, then push it past the paper with terrain, bump mapping, domain warping, and a measurement harness.",
-          "All material and terrain textures are computed in fragment and vertex shaders from object-space coordinates. Only mesh positions, normals, and UVs are uploaded to the GPU.",
-        ],
-      },
-      {
-        title: "Noise core",
-        bullets: [
-          "Integer-hash value noise and gradient (Perlin) noise in 2D and 3D, with the original cubic fade (3t^2 - 2t^3) and Perlin's improved quintic fade (6t^5 - 15t^4 + 10t^3).",
-          "Hash-based simplex noise in 2D and 3D, with no permutation table.",
-          "fBm (sum p^i n(2^i x)) and turbulence (sum p^i |n(2^i x)|), with adjustable octave count, persistence, and lacunarity.",
-          "Domain warping f(p + w(p)) and finite-difference fBm gradients for bump mapping.",
-        ],
-      },
-      {
-        title: "Demos",
-        bullets: [
-          "Material gallery: marble, wood, and cloud materials on spheres, a stone cube with noise-driven bump mapping, and a brick wall using a brick_texture() material. Time animates the cloud surface.",
-          "fBm terrain: displaced grid mesh, finite-difference normals, height and slope colouring (water, sand, grass, rock, snow), directional lighting, and atmospheric fog.",
-          "Noise laboratory: full-screen view of raw base noise, fBm, turbulence, domain-warped fBm, fBm gradient magnitude, or a colour ramp.",
-          "Bump mapping / animation: a single object with adjustable bump strength and a perturbed-normal debug view.",
-        ],
-      },
-      {
-        title: "Experiment harness",
-        body: [
-          "A controlled fBm test image is rendered into an offscreen framebuffer while the harness sweeps base noise type (value, Perlin, simplex), octave count (N = 1..12), persistence, base frequency, and fade curve.",
-          "For every configuration it records GPU time with OpenGL timer queries, exports a binary PPM image, and computes RMSE against the 12-octave reference. Results are written to measurements.csv.",
-        ],
-        code: {
-          language: "bash",
-          content: `./Project --experiment experiments/run \\
-  --resolution 512 --frames 20 --warmup 3 \\
-  --types 0,1,2 --persistences 0.3,0.5,0.7 \\
-  --frequencies 2,4,8 --fades 0,1`,
-        },
-      },
-      {
-        title: "Analysis tool",
-        body: [
-          "noise_analysis is a standalone C++ tool with no OpenGL dependency. It performs a 2D FFT with a Hann window, computes radially and angularly averaged power spectra, fits a log-log slope to the radial spectrum, and writes spectra.csv.",
-          "It can also compare any pair of same-sized PPM images with RMSE, which makes the octave-convergence and noise-type comparisons reproducible outside the viewer.",
-        ],
-      },
-    ],
-    results: [
-      { value: "3", label: "noise bases", note: "value, Perlin, simplex" },
-      { value: "4", label: "real-time demos" },
-      { value: "1..12", label: "fBm octave sweep" },
-      { value: "2D FFT", label: "spectral analysis" },
-    ],
-  },
-  {
     slug: "vulkan-engine",
     title: "Vulkan Engine",
     subtitle: "A Blinn-Phong renderer built on a from-scratch Vulkan engine.",
     summary:
-      "A C++ renderer on Vulkan 1.4 that loads glTF assets, uses dynamic rendering and synchronization2, and exposes camera, lighting, and debug controls through Dear ImGui.",
+      "A from-scratch renderer that loads glTF scenes, uses dynamic rendering and synchronization2, and exposes camera, lighting, and debug controls through an editor UI.",
     dates: "Jan 2026 - present",
     year: "2026",
     category: "Graphics",
@@ -475,69 +259,109 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "semantic-paper-search",
-    title: "Semantic Research Paper Search",
-    subtitle: "A MariaDB research platform with 1024-dimensional vector search.",
+    slug: "procedural-noise-textures",
+    title: "Procedural Noise & Textures",
+    subtitle:
+      "Real-time Perlin noise, fBm materials, terrain, and a spectral analysis harness.",
     summary:
-      "An academic research platform that stores paper, domain, user, query, and job embeddings in MariaDB and retrieves conceptually related results with cosine distance instead of keyword matching.",
-    dates: "Jan 2026 - Apr 2026",
+      "Real-time procedural materials, terrain, and bump mapping built on Perlin's noise pipeline, with a harness that measures spectral behaviour and render cost.",
+    dates: "Monsoon 2026",
     year: "2026",
-    category: "AI & Data",
-    ai: true,
+    category: "Graphics",
+    ai: false,
     team: true,
-    tech: ["MariaDB 12", "Python", "Ollama", "SQL", "Vector Search"],
+    tech: ["OpenGL 3.3", "C++", "GLSL", "GLFW", "GLM", "Dear ImGui"],
     links: [
-      { label: "GitHub", href: "https://github.com/EaSeaPC/RA", kind: "code" },
+      {
+        label: "GitHub",
+        href: "https://github.com/karanveer24294/CG-Project",
+        kind: "code",
+      },
     ],
-    cover: { type: "generated", variant: "vector", label: "1024-d" },
-    media: [],
+    cover: {
+      type: "image",
+      src: "/projects/procedural-noise-textures/demo1.png",
+      alt: "Material gallery demo showing procedural marble, wood, cloud, and stone materials",
+    },
+    media: [
+      {
+        type: "image",
+        src: "/projects/procedural-noise-textures/demo1.png",
+        alt: "Material gallery with marble, wood, cloud spheres, a stone cube, and a brick wall",
+        caption: "Demo 1: material gallery (marble, wood, cloud, stone, brick)",
+      },
+      {
+        type: "image",
+        src: "/projects/procedural-noise-textures/demo2.png",
+        alt: "Procedural fBm terrain with height colouring and atmospheric fog",
+        caption: "Demo 2: fBm terrain with height/slope colouring and fog",
+      },
+      {
+        type: "image",
+        src: "/projects/procedural-noise-textures/demo3.png",
+        alt: "Noise laboratory view showing a procedural noise field",
+        caption: "Demo 3: noise laboratory (base noise, fBm, turbulence, warp)",
+      },
+      {
+        type: "image",
+        src: "/projects/procedural-noise-textures/demo4.png",
+        alt: "Bump-mapped object lit with procedural noise perturbation",
+        caption: "Demo 4: bump mapping and animated perturbed normals",
+      },
+    ],
     sections: [
       {
         title: "Overview",
         body: [
-          "The project explores what a research paper search engine looks like when the database itself understands similarity. Instead of matching tokens, it stores dense embeddings and asks MariaDB for the closest vectors.",
-          "The schema covers papers, authors, institutions, venues, domains, job postings, searches, and the relationship tables between them. Papers, domains, users, queries, and jobs all carry a VECTOR(1024) embedding.",
+          "A course project for Computer Graphics (Monsoon 2026), built with Karanveer Singh. The goal was to implement Ken Perlin's An Image Synthesizer pipeline in real time, then push it past the paper with terrain, bump mapping, domain warping, and a measurement harness.",
+          "All material and terrain textures are computed in fragment and vertex shaders from object-space coordinates. Only mesh positions, normals, and UVs are uploaded to the GPU.",
         ],
       },
       {
-        title: "Data model",
+        title: "Noise core",
         bullets: [
-          "MariaDB 12 with native vector support and VECTOR(1024) columns.",
-          "Entity tables for papers, domains, users, queries, and job postings.",
-          "Relationship tables for authorship, publication, affiliation, interests, and search results.",
-          "Referential integrity through foreign keys across the whole schema.",
+          "Integer-hash value noise and gradient (Perlin) noise in 2D and 3D, with the original cubic fade (3t^2 - 2t^3) and Perlin's improved quintic fade (6t^5 - 15t^4 + 10t^3).",
+          "Hash-based simplex noise in 2D and 3D, with no permutation table.",
+          "fBm (sum p^i n(2^i x)) and turbulence (sum p^i |n(2^i x)|), with adjustable octave count, persistence, and lacunarity.",
+          "Domain warping f(p + w(p)) and finite-difference fBm gradients for bump mapping.",
         ],
       },
       {
-        title: "Semantic search",
+        title: "Demos",
+        bullets: [
+          "Material gallery: marble, wood, and cloud materials on spheres, a stone cube with noise-driven bump mapping, and a brick wall using a brick_texture() material. Time animates the cloud surface.",
+          "fBm terrain: displaced grid mesh, finite-difference normals, height and slope colouring (water, sand, grass, rock, snow), directional lighting, and atmospheric fog.",
+          "Noise laboratory: full-screen view of raw base noise, fBm, turbulence, domain-warped fBm, fBm gradient magnitude, or a colour ramp.",
+          "Bump mapping / animation: a single object with adjustable bump strength and a perturbed-normal debug view.",
+        ],
+      },
+      {
+        title: "Experiment harness",
         body: [
-          "Text is embedded with Ollama's mxbai-embed-large model, producing 1024-dimensional vectors. Search ranks papers by cosine distance against the query embedding, which surfaces conceptually related work even when the wording is different.",
-          "A Python layer generates embeddings and populates the database; MariaDB does the similarity ranking at query time.",
+          "A controlled fBm test image is rendered into an offscreen framebuffer while the harness sweeps base noise type (value, Perlin, simplex), octave count (N = 1..12), persistence, base frequency, and fade curve.",
+          "For every configuration it records GPU time with OpenGL timer queries, exports a binary PPM image, and computes RMSE against the 12-octave reference. Results are written to measurements.csv.",
         ],
         code: {
-          language: "sql",
-          content: `SELECT p.title, p.abstract,
-       COSINE_DISTANCE(p.semantic_embedding,
-           VEC_FromText('[query_vector]')) AS similarity
-FROM Research_Paper p
-ORDER BY similarity
-LIMIT 10;`,
+          language: "bash",
+          content: `./Project --experiment experiments/run \\
+  --resolution 512 --frames 20 --warmup 3 \\
+  --types 0,1,2 --persistences 0.3,0.5,0.7 \\
+  --frequencies 2,4,8 --fades 0,1`,
         },
       },
       {
-        title: "Stack",
-        bullets: [
-          "MariaDB 12 with built-in vector functions.",
-          "Python scripts for scraping, generation, and embedding updates.",
-          "Ollama + mxbai-embed-large for 1024-dimensional text embeddings.",
-          "SQL for schema, population, indexing, and verification.",
+        title: "Analysis tool",
+        body: [
+          "noise_analysis is a standalone C++ tool with no OpenGL dependency. It performs a 2D FFT with a Hann window, computes radially and angularly averaged power spectra, fits a log-log slope to the radial spectrum, and writes spectra.csv.",
+          "It can also compare any pair of same-sized PPM images with RMSE, which makes the octave-convergence and noise-type comparisons reproducible outside the viewer.",
         ],
       },
     ],
     results: [
-      { value: "1024", label: "embedding dimensions" },
-      { value: "5", label: "embedded entity tables" },
-      { value: "1", label: "cosine-distance query", note: "instead of keyword matching" },
+      { value: "3", label: "noise bases", note: "value, Perlin, simplex" },
+      { value: "4", label: "real-time demos" },
+      { value: "1..12", label: "fBm octave sweep" },
+      { value: "2D FFT", label: "spectral analysis" },
     ],
   },
   {
@@ -545,7 +369,7 @@ LIMIT 10;`,
     title: "3D Modelling Software",
     subtitle: "A Teddy-inspired tool that turns stacked 2D cross-sections into 3D meshes.",
     summary:
-      "An experimental OpenGL modelling tool: draw freeform cross-sections, arrange them along Z, generate a closed triangulated mesh with Phong shading, and export it as OBJ.",
+      "Draw freeform cross-sections, arrange them along Z, generate a closed triangulated mesh with Phong shading, and export the result as OBJ.",
     dates: "Mar 2025 - Apr 2025",
     year: "2025",
     category: "Graphics",
@@ -640,60 +464,179 @@ cmake .. && make
     ],
   },
   {
-    slug: "ue5-animation-practical",
-    title: "UE5 Animation Practical",
+    slug: "slowgold",
+    title: "SlowGold",
     subtitle:
-      "A real-time scene built in two hours for an animation course end-semester practical.",
+      "A time-bending 2D action-platformer built for GMTK Game Jam 2026.",
     summary:
-      "A two-hour Unreal Engine 5 practical: a landscape scene assembled with PCG foliage, Niagara particles, Mixamo animations, Fab assets, and post-process colour correction.",
-    dates: "2025",
-    year: "2025",
-    category: "Graphics",
-    ai: false,
-    tech: ["Unreal Engine 5", "Niagara", "PCG", "Landscape", "Mixamo"],
+      "A six-person jam entry where time is the weapon and enemies are the ammunition: slow the room, freeze a target, grab it, and slingshot it into hazards or other enemies.",
+    dates: "Jul 2026",
+    year: "2026",
+    category: "Games",
+    ai: true,
+    team: true,
+    tech: ["Godot 4.7", "GDScript", "HTML5", "Game Design"],
     links: [
       {
-        label: "Demo video",
-        href: "https://drive.google.com/file/d/1gCwJ3xiy1z_K_O9CSTNdmoMc09JFA78m/view?usp=sharing",
+        label: "Play in browser",
+        href: "https://evilcultist.itch.io/slowgold",
         kind: "demo",
+      },
+      {
+        label: "GitHub",
+        href: "https://github.com/ka1rav6/gmtk-26",
+        kind: "code",
+      },
+      {
+        label: "GMTK 2026 entry",
+        href: "https://itch.io/jam/gmtk-jam-2026/rate/4829640",
       },
     ],
     cover: {
       type: "image",
-      src: "/projects/ue5-animation-practical/poster.jpg",
-      alt: "Poster frame from the Unreal Engine 5 animation practical scene",
+      src: "/projects/slowgold/cover.webp",
+      alt: "SlowGold key art for the GMTK Game Jam 2026 entry",
     },
     media: [
       {
-        type: "embed",
-        src: "https://drive.google.com/file/d/1gCwJ3xiy1z_K_O9CSTNdmoMc09JFA78m/preview",
-        title: "UE5 Animation Practical demo video",
-        caption: "End-semester practical submission (2-hour build)",
+        type: "image",
+        src: "/projects/slowgold/screenshot-01.webp",
+        alt: "SlowGold gameplay screenshot from the GMTK 2026 jam build",
+        caption: "Gameplay from the jam build",
+      },
+      {
+        type: "image",
+        src: "/projects/slowgold/screenshot-02.webp",
+        alt: "SlowGold level layout with platforms and hazards",
+        caption: "Platforms, hazards, and vertical routes",
+      },
+      {
+        type: "image",
+        src: "/projects/slowgold/screenshot-03.webp",
+        alt: "SlowGold combat encounter with enemies and environment art",
+        caption: "An enemy encounter in the hand-drawn world",
+      },
+      {
+        type: "image",
+        src: "/projects/slowgold/screenshot-04.webp",
+        alt: "Later SlowGold level with a dense platforming section",
+        caption: "A later level from the jam build",
       },
     ],
     sections: [
       {
         title: "Overview",
         body: [
-          "This scene was my submission for an animation course end-semester practical exam, built in two hours. The constraint was speed: assemble a readable, animated real-time scene using the Unreal Engine tools available in the editor.",
-          "The result combines procedural foliage, particle effects, a sculpted landscape, character animation, and a final colour pass.",
+          "SlowGold is a 2D action-platformer built with a six-person team for GMTK Game Jam 2026. The hook is simple: time is a resource, and every enemy is potential ammunition.",
+          "You move, wall-jump, and fight through 13 levels, but the interesting choices come from Power Mode. Activating it drops the whole room to 10% speed, then lets you mark enemies for a countdown, grab them, and slingshot them into hazards or each other.",
         ],
       },
       {
-        title: "Scene breakdown",
+        title: "Time as a resource",
         bullets: [
-          "PCG (Procedural Content Generation) for foliage placement across the landscape.",
-          "Niagara for the hanging particles and mana effect.",
-          "Landscape editor for terrain sculpting and scene layout.",
-          "Post-process volume for colour correction and final look.",
-          "Mixamo animations and Fab assets for character motion and scene dressing.",
+          "Power Mode slows selectable enemies, bullets, platforms, and saws to 10% while draining Elixir; Elixir regenerates when the mode is off.",
+          "Left-clicking an enemy in Power Mode freezes it on a countdown. Frozen enemies can be right-click-dragged and released as a slingshot projectile.",
+          "The grab key picks up the nearest enemy so it can be carried and released independently of the time-slow throw.",
+          "Laser enemies can be turned against the rest of the room, and every level runs against a 100-second clock.",
+        ],
+      },
+      {
+        title: "Enemies and level systems",
+        bullets: [
+          "Five enemy archetypes: basic melee, gunner, sniper, laser, and long laser. Crates are grabbable objects that can be thrown.",
+          "Thirteen playable levels mix static and moving platforms, selectable platforms, locked portals, saws, killzones, spawners, and destroyable geometry.",
+          "Enemies inherit from a shared generic_enemy.gd base class and stay dormant until the player enters an activation area.",
+          "Platform, saw, and enemy motion is driven in code; the HUD, level timer, and portal requirements are shared across levels.",
+        ],
+      },
+      {
+        title: "Architecture",
+        bullets: [
+          "Godot 4.7 with GDScript, using a mobile renderer and pixel-snapped 2D rendering for the hand-drawn art.",
+          "A Global autoload singleton owns power mode, elixir, score, kill count, level transitions, and the timer.",
+          "Physics layers separate the player, world, bullets, enemies, killzones, and pass-through platforms.",
+          "The same project exports to HTML5 for the browser build and Windows for download.",
+        ],
+      },
+      {
+        title: "Jam build",
+        body: [
+          "The game was made for GMTK Game Jam 2026 and submitted by a six-person team in the final hours. The build includes a start menu, level select, how-to-play overlay, options, pause and death screens, and a browser export.",
+          "It is a prototype rather than a polished release, but the loop is complete: each level asks you to read a room, spend Elixir at the right moment, and turn the enemies' own hazards against them.",
         ],
       },
     ],
     results: [
-      { value: "2 hrs", label: "build time" },
-      { value: "UE5", label: "engine" },
-      { value: "PCG + Niagara", label: "procedural systems" },
+      { value: "6", label: "person team" },
+      { value: "13", label: "playable levels" },
+      { value: "10%", label: "time scale" },
+      { value: "HTML5", label: "browser build" },
+    ],
+  },
+  {
+    slug: "semantic-paper-search",
+    title: "Semantic Research Paper Search",
+    subtitle: "A MariaDB research platform with 1024-dimensional vector search.",
+    summary:
+      "An academic research platform that stores paper, domain, user, query, and job embeddings in MariaDB and retrieves conceptually related results with cosine distance instead of keyword matching.",
+    dates: "Jan 2026 - Apr 2026",
+    year: "2026",
+    category: "AI & Data",
+    ai: true,
+    team: true,
+    tech: ["MariaDB 12", "Python", "Ollama", "SQL", "Vector Search"],
+    links: [
+      { label: "GitHub", href: "https://github.com/EaSeaPC/RA", kind: "code" },
+    ],
+    cover: { type: "generated", variant: "vector", label: "1024-d" },
+    media: [],
+    sections: [
+      {
+        title: "Overview",
+        body: [
+          "The project explores what a research paper search engine looks like when the database itself understands similarity. Instead of matching tokens, it stores dense embeddings and asks MariaDB for the closest vectors.",
+          "The schema covers papers, authors, institutions, venues, domains, job postings, searches, and the relationship tables between them. Papers, domains, users, queries, and jobs all carry a VECTOR(1024) embedding.",
+        ],
+      },
+      {
+        title: "Data model",
+        bullets: [
+          "MariaDB 12 with native vector support and VECTOR(1024) columns.",
+          "Entity tables for papers, domains, users, queries, and job postings.",
+          "Relationship tables for authorship, publication, affiliation, interests, and search results.",
+          "Referential integrity through foreign keys across the whole schema.",
+        ],
+      },
+      {
+        title: "Semantic search",
+        body: [
+          "Text is embedded with Ollama's mxbai-embed-large model, producing 1024-dimensional vectors. Search ranks papers by cosine distance against the query embedding, which surfaces conceptually related work even when the wording is different.",
+          "A Python layer generates embeddings and populates the database; MariaDB does the similarity ranking at query time.",
+        ],
+        code: {
+          language: "sql",
+          content: `SELECT p.title, p.abstract,
+       COSINE_DISTANCE(p.semantic_embedding,
+           VEC_FromText('[query_vector]')) AS similarity
+FROM Research_Paper p
+ORDER BY similarity
+LIMIT 10;`,
+        },
+      },
+      {
+        title: "Stack",
+        bullets: [
+          "MariaDB 12 with built-in vector functions.",
+          "Python scripts for scraping, generation, and embedding updates.",
+          "Ollama + mxbai-embed-large for 1024-dimensional text embeddings.",
+          "SQL for schema, population, indexing, and verification.",
+        ],
+      },
+    ],
+    results: [
+      { value: "1024", label: "embedding dimensions" },
+      { value: "5", label: "embedded entity tables" },
+      { value: "1", label: "cosine-distance query", note: "instead of keyword matching" },
     ],
   },
   {
@@ -895,6 +838,63 @@ zig build run
       { value: "2", label: "Wasm modules" },
       { value: "32x32", label: "checkerboard grid" },
       { value: "250ms", label: "color cycle" },
+    ],
+  },
+  {
+    slug: "ue5-animation-practical",
+    title: "UE5 Animation Practical",
+    subtitle:
+      "A real-time scene built in two hours for an animation course end-semester practical.",
+    summary:
+      "A two-hour animation-course practical: a landscape scene assembled with procedural foliage, Niagara particles, Mixamo animation, and post-process colour correction.",
+    dates: "2025",
+    year: "2025",
+    category: "Graphics",
+    ai: false,
+    tech: ["Unreal Engine 5", "Niagara", "PCG", "Landscape", "Mixamo"],
+    links: [
+      {
+        label: "Demo video",
+        href: "https://drive.google.com/file/d/1gCwJ3xiy1z_K_O9CSTNdmoMc09JFA78m/view?usp=sharing",
+        kind: "demo",
+      },
+    ],
+    cover: {
+      type: "image",
+      src: "/projects/ue5-animation-practical/poster.jpg",
+      alt: "Poster frame from the Unreal Engine 5 animation practical scene",
+    },
+    media: [
+      {
+        type: "embed",
+        src: "https://drive.google.com/file/d/1gCwJ3xiy1z_K_O9CSTNdmoMc09JFA78m/preview",
+        title: "UE5 Animation Practical demo video",
+        caption: "End-semester practical submission (2-hour build)",
+      },
+    ],
+    sections: [
+      {
+        title: "Overview",
+        body: [
+          "This scene was my submission for an animation course end-semester practical exam, built in two hours. The constraint was speed: assemble a readable, animated real-time scene using the Unreal Engine tools available in the editor.",
+          "The result combines procedural foliage, particle effects, a sculpted landscape, character animation, and a final colour pass.",
+        ],
+      },
+      {
+        title: "Scene breakdown",
+        bullets: [
+          "PCG (Procedural Content Generation) for foliage placement across the landscape.",
+          "Niagara for the hanging particles and mana effect.",
+          "Landscape editor for terrain sculpting and scene layout.",
+          "Post-process volume for colour correction and final look.",
+          "Mixamo animations and Fab assets for character motion and scene dressing.",
+        ],
+      },
+    ],
+    results: [
+      { value: "2 hrs", label: "build time" },
+      { value: "UE5", label: "engine" },
+      { value: "PCG + Niagara", label: "procedural systems" },
     ],
   },
 ];

@@ -362,6 +362,32 @@ textarea {
   text-transform: uppercase;
 }
 
+.footer-simple {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px 24px;
+  padding-bottom: 24px;
+  color: var(--subtle);
+  font-size: 0.78rem;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+}
+
+.footer-links a {
+  color: var(--on-surface-variant);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: var(--primary);
+}
+
 /* ---------- Shared page intro ---------- */
 
 .page-intro {
@@ -478,6 +504,74 @@ textarea {
   color: var(--on-surface-variant);
   font-size: 0.95rem;
   line-height: 1.65;
+}
+
+.home-proof {
+  padding-bottom: clamp(24px, 4vw, 40px);
+}
+
+.home-proof-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.home-proof-media {
+  overflow: hidden;
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-sm);
+  background: var(--surface-low);
+}
+
+.home-proof-media img {
+  width: 100%;
+  aspect-ratio: 21 / 9;
+  object-fit: cover;
+  transition: transform 0.5s var(--ease);
+}
+
+.home-proof-link:hover .home-proof-media img {
+  transform: scale(1.01);
+}
+
+.home-proof-caption {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 2px 0;
+  color: var(--on-surface-variant);
+  font-size: 0.84rem;
+}
+
+.home-proof-caption .mono {
+  color: var(--primary);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.home-proof-caption span:last-child {
+  margin-left: auto;
+  color: var(--primary);
+}
+
+.home-featured {
+  padding-top: clamp(8px, 2vw, 20px);
+  padding-bottom: clamp(36px, 5vw, 64px);
+}
+
+.home-featured-more {
+  margin-top: 20px;
+}
+
+.projects-note {
+  margin: 0 0 18px;
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+.projects-note .tag {
+  vertical-align: middle;
 }
 
 .index-links {

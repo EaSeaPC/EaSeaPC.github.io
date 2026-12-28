@@ -9,7 +9,6 @@ export function ProjectCard({ project }: { project: Project }) {
       <Link className="project-card-link" href={`/projects/${project.slug}/`}>
         <div className="project-card-cover">
           <ProjectCover cover={project.cover} />
-          <span className="project-card-year mono">{project.year}</span>
         </div>
         <div className="project-card-body">
           <div className="project-card-kicker mono">

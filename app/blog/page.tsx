@@ -6,8 +6,14 @@ import { getAllPosts } from "@/lib/posts";
 export const metadata: Metadata = {
   title: "Blog",
   description:
-    "Notes on rendering, shaders, graphics engineering, and building things by Keshav Singh.",
+    "Notes on rendering, shaders, graphics engineering, and building things.",
   alternates: { canonical: "/blog/" },
+  openGraph: {
+    title: "Blog — Keshav Singh",
+    description:
+      "Notes on rendering, shaders, graphics engineering, and building things.",
+    url: "/blog/",
+  },
 };
 
 export default function BlogPage() {
@@ -16,9 +22,9 @@ export default function BlogPage() {
   return (
     <div className="page">
       <PageIntro
-        eyebrow="02 / Writing"
+        eyebrow="Writing"
         title="Blog"
-        intro="Working notes on rendering, shaders, tools, and the parts of a project that do not fit in a case study."
+        intro="Notes on rendering, shaders, and the engineering behind the projects."
       />
       <div className="wrap post-list">
         {posts.length > 0 ? (

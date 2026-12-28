@@ -3,9 +3,9 @@ export const site = {
   role: "Graphics programmer",
   tagline: "I build real-time renderers, shaders, and path tracers.",
   intro:
-    "B.Tech student in Computer Science and AI at IIIT Delhi. I work on Vulkan engines, procedural scenes, and graphics research.",
+    "B.Tech CS & AI student at IIIT Delhi. Currently building a Vulkan renderer and writing path tracers.",
   description:
-    "Portfolio of Keshav Singh, a graphics programmer working on Vulkan engines, procedural scenes, path tracing, and systems projects.",
+    "Keshav Singh — graphics programmer. Vulkan rendering, path tracing, shaders, and systems projects.",
   email: "keshav24300@iiitd.ac.in",
   phone: "9990099242", // intentionally not rendered
   location: "New Delhi, India",

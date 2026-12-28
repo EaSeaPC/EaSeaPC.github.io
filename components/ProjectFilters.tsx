@@ -9,7 +9,7 @@ import {
 import { ProjectCard } from "./ProjectCard";
 
 export function ProjectFilters({ projects }: { projects: Project[] }) {
-  const [active, setActive] = useState<"All" | ProjectCategory>("All");
+  const [active, setActive] = useState<"All" | ProjectCategory>("Graphics");
   const visible =
     active === "All"
       ? projects

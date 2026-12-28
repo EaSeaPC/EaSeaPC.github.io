@@ -1,39 +1,24 @@
 import Link from "next/link";
+import { ProjectCard } from "@/components/ProjectCard";
+import { getProject } from "@/data/projects";
 import { site } from "@/data/site";
+import { asset } from "@/lib/paths";
 
-const indexLinks = [
-  {
-    href: "/projects/",
-    number: "01",
-    title: "Projects",
-    detail: "Engines, path tracers, tools, and systems work.",
-  },
-  {
-    href: "/blog/",
-    number: "02",
-    title: "Blog",
-    detail: "Notes on rendering, code, and the process.",
-  },
-  {
-    href: "/about/",
-    number: "03",
-    title: "About",
-    detail: "Research, experience, and the short version.",
-  },
-  {
-    href: "/contact/",
-    number: "04",
-    title: "Contact",
-    detail: "For work, collaboration, or a graphics question.",
-  },
+const featuredSlugs = [
+  "urban-path-tracer",
+  "vulkan-engine",
+  "procedural-noise-textures",
 ];
 
 export default function Home() {
+  const featured = featuredSlugs
+    .map((slug) => getProject(slug))
+    .filter((project): project is NonNullable<typeof project> => Boolean(project));
+
   return (
     <div className="home">
       <section className="home-hero wrap">
         <div className="home-top">
-          <p className="eyebrow">Portfolio / 2026</p>
           <p className="home-status mono">
             <span className="status-dot" aria-hidden="true" />
             {site.availability}
@@ -54,25 +39,40 @@ export default function Home() {
         </div>
       </section>
 
-      <nav className="index-links wrap" aria-label="Site sections">
-        {indexLinks.map((link) => (
-          <Link className="index-link" href={link.href} key={link.href}>
-            <span className="index-number mono">{link.number}</span>
-            <span className="index-copy">
-              <strong>{link.title}</strong>
-              <small>{link.detail}</small>
-            </span>
-            <span className="index-arrow" aria-hidden="true">
-              ↗
-            </span>
-          </Link>
-        ))}
-      </nav>
+      <section className="wrap home-proof" aria-label="Featured render">
+        <Link className="home-proof-link" href="/projects/urban-path-tracer/">
+          <div className="home-proof-media">
+            <img
+              src={asset("/projects/urban-path-tracer/scene-1.webp")}
+              alt="Path-traced procedural urban scene rendered with multi-bounce global illumination"
+              loading="eager"
+              decoding="async"
+            />
+          </div>
+          <div className="home-proof-caption">
+            <span className="mono">Featured render</span>
+            <span>Urban Scene with Multi-Bounce Path Tracing</span>
+            <span aria-hidden="true">↗</span>
+          </div>
+        </Link>
+      </section>
 
-      <div className="home-foot wrap">
-        <span className="mono">IIIT Delhi / CS + AI</span>
-        <span className="mono">Pick a door</span>
-      </div>
+      <section className="wrap home-featured" aria-labelledby="featured-work">
+        <div className="section-heading">
+          <p className="eyebrow" id="featured-work">Selected work</p>
+          <h2>Graphics projects</h2>
+        </div>
+        <div className="project-grid">
+          {featured.map((project) => (
+            <ProjectCard key={project.slug} project={project} />
+          ))}
+        </div>
+        <div className="home-featured-more">
+          <Link className="button" href="/projects/">
+            All projects <span aria-hidden="true">↗</span>
+          </Link>
+        </div>
+      </section>
     </div>
   );
 }

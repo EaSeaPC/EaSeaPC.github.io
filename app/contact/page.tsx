@@ -10,15 +10,21 @@ export const metadata: Metadata = {
   description:
     "Get in touch with Keshav Singh about graphics, rendering, research, or collaboration.",
   alternates: { canonical: "/contact/" },
+  openGraph: {
+    title: "Contact — Keshav Singh",
+    description:
+      "Get in touch with Keshav Singh about graphics, rendering, research, or collaboration.",
+    url: "/contact/",
+  },
 };
 
 export default function ContactPage() {
   return (
     <div className="page contact-page">
       <PageIntro
-        eyebrow="04 / Contact"
+        eyebrow="Contact"
         title="Let's talk rendering."
-        intro="Open to graphics and rendering work, research collaborations, and questions about anything on the site. Email is the fastest route."
+        intro="Open to graphics/rendering work, research collaborations, and technical questions. Email is the fastest route."
       />
 
       <div className="wrap contact-lead">
@@ -38,9 +44,9 @@ export default function ContactPage() {
         <section className="contact-form-wrap" aria-labelledby="contact-form-title">
           <div className="section-heading section-heading--compact">
             <p className="eyebrow">Message</p>
-            <h2 id="contact-form-title">Write it here first.</h2>
+            <h2 id="contact-form-title">Send a note.</h2>
             <p>
-              The form builds a prefilled email in your own mail app. Nothing is
+              This form opens a prefilled email in your mail app. Nothing is
               submitted to this site.
             </p>
           </div>
@@ -48,10 +54,6 @@ export default function ContactPage() {
         </section>
 
         <aside className="contact-details">
-          <div className="fact">
-            <span className="eyebrow">Email</span>
-            <a href={`mailto:${site.email}`}>{site.email}</a>
-          </div>
           <div className="fact">
             <span className="eyebrow">Location</span>
             <p>{site.location}</p>

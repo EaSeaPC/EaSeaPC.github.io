@@ -8,38 +8,36 @@ import { asset } from "@/lib/paths";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "About Keshav Singh: graphics research, rendering projects, education, and experience at IIIT Delhi.",
+    "Graphics programmer and CS+AI student at IIIT Delhi. Research, rendering projects, and experience.",
   alternates: { canonical: "/about/" },
+  openGraph: {
+    title: "About — Keshav Singh",
+    description:
+      "Graphics programmer and CS+AI student at IIIT Delhi. Research, rendering projects, and experience.",
+    url: "/about/",
+  },
 };
 
 export default function AboutPage() {
   return (
     <div className="page about-page">
       <PageIntro
-        eyebrow="03 / About"
-        title="A graphics programmer who likes the whole stack."
-        intro="I care about the frame, the data that gets there, and the tools that make both easier to reason about."
+        eyebrow="About"
+        title="I like the full graphics stack."
+        intro="From Vulkan synchronization and path tracers to the tools that make a frame easier to debug."
       />
 
       <div className="wrap about-grid">
         <div className="about-copy">
           <p className="lead">
-            I am a B.Tech student in Computer Science and Artificial Intelligence
-            at IIIT Delhi, working mostly on real-time rendering and graphics
-            systems.
+            I&apos;m a B.Tech CS &amp; AI student at IIIT Delhi, focused on
+            real-time rendering and graphics systems.
           </p>
           <p>
             My work sits between the GPU and the code that feeds it: Vulkan
             engines, procedural worlds, path tracers, and small tools that make a
             technique easier to see. I like projects where the result is visible
             on screen but the interesting part is the pipeline underneath.
-          </p>
-          <p>
-            I spent May to December 2025 as a research intern in the Graphics
-            Research Group at IIITD, working on zero-shot 3D motion transfer from
-            video to sketches. I have also led a DD Robocon team, co-taught a
-            seven-week web development series, and run an ESP32 Bluetooth HID
-            workshop.
           </p>
           <div className="button-row">
             <a className="button button--primary" href={asset(site.resume)} download>

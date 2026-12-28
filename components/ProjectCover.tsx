@@ -39,7 +39,7 @@ export function ProjectCover({
           <span />
           <span />
         </div>
-        <div className="gen-cover-content">
+        <div className="gen-cover-content" aria-hidden="true">
           <span className="gen-kicker">semantic index</span>
           <strong>{cover.label ?? "1024-d"}</strong>
           <span className="gen-caption">cosine distance / vector search</span>
@@ -65,7 +65,7 @@ export function ProjectCover({
           <span key={row}>{row}</span>
         ))}
       </div>
-      <div className="gen-cover-content">
+      <div className="gen-cover-content" aria-hidden="true">
         <span className="gen-kicker">instruction encoding</span>
         <strong>{cover.label ?? "RV32I"}</strong>
         <span className="gen-caption">R / I / S / B / J formats</span>
