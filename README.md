@@ -39,7 +39,7 @@ routes in a browser.
   `data/`.
 - `public/projects/<slug>/` — project images and videos.
 
-The resume PDF `data/resume_latest_SEPT26.pdf` is the source download; it is
+The resume PDF `data/resume_post_gh_rename.pdf` is the source download; it is
 copied to `public/resume.pdf` for the site.
 
 ## Design

@@ -67,11 +67,10 @@ export const resume = {
       tech: ["GLSL", "PBR", "ShaderToy"],
       dates: "May 2026 - Jun 2026",
       bullets: [
-        "Built a fully procedural urban environment using SDFs, with terrain, forests, bridges, and an infinite city generated through stochastic cell-based instancing.",
+        "Built a fully procedural urban scene using SDFs, with terrain, forests, bridges, and an infinite city generated through stochastic cell-based PCG for the HPG Student Competition 2026.",
         "Implemented a physically based path tracer with 5-bounce GI, GGX importance sampling, Russian roulette termination, refraction, volumetric fog, cloud rendering, and soft shadows.",
         "Optimized with hierarchical SDF LODs, bounding-volume culling, adaptive canopy detail, early-out ray marching, temporal accumulation denoising, and selective city-cell evaluation: a 10x framerate increase over baseline.",
-        "Runs at about 11 FPS at 640 × 360 on an RTX 4050 (100 steps, 400 units max distance, 0.005 surface distance threshold).",
-        "Entered into the HPG Student Competition 2026.",
+        "Runs at about 11 FPS at 640 × 360 on an RTX 4050 Mobile (100 steps, 400 units max distance, 0.005 surface distance threshold).",
       ],
       links: [
         { label: "ShaderToy", href: "https://www.shadertoy.com/view/NXs3Rs" },
@@ -133,11 +132,11 @@ export const resume = {
   experience: [
     {
       title: "Research Intern, Graphics Research Group, IIITD",
-      subtitle: "Guide: Gaurav Rai",
+      subtitle: "Guide: Dr. Ojaswa Sharma",
       tech: ["C++", "OpenGL", "Python"],
       dates: "May 2025 - Dec 2025",
       bullets: [
-        "Designed and benchmarked rig-based and rig-free pipelines for zero-shot 3D motion transfer from video to sketches, evaluating correspondence and generative approaches across visual consistency and structural coherence metrics.",
+        "Designed and benchmarked rig-based and rig-free pipelines for zero-shot 3D motion transfer from video to sketches, evaluating correspondence and generative approaches.",
         "Implemented and compared multiple animation transfer techniques, with quantitative and qualitative analysis to guide research direction.",
         "Contributed to the research codebases by opening and merging PRs, reproducing prior results, and validating experimental baselines.",
       ],
@@ -147,7 +146,7 @@ export const resume = {
       tech: ["Docker", "Gazebo", "ROS"],
       dates: "Dec 2025 - Mar 2026",
       bullets: [
-        "Led a multidisciplinary team of 1st and 2nd-year students, coordinating task allocation and design; cleared the first stage with a 75% score.",
+        "Led a multidisciplinary team of undergrads, coordinating task allocation and design for DD Robocon; cleared the first stage with a 75% score.",
         "Built and tested robotic systems in ROS/Gazebo; designed and tuned PID controllers for motion control.",
       ],
     },
@@ -171,22 +170,22 @@ export const resume = {
 
   positions: [
     { role: "Webmaster", org: "IEEE Student Branch IIITD", dates: "Aug 2025 - Jul 2026" },
-    { role: "Development Lead", org: "Byld (Software Development Club)", dates: "Aug 2025 - present" },
-    { role: "Web-Development Head", org: "Évariste", dates: "Sep 2025 - present" },
-    { role: "Club Coordinator", org: "Machaan (Dramatics Club)", dates: "Aug 2025 - Jul 2026" },
+    { role: "Low Level Development Head", org: "Byld (Software Development Club)", dates: "Aug 2025 - Oct 2026" },
+    { role: "Web-Development Head", org: "Évariste (Mathematics Society)", dates: "Sep 2025 - Aug 2026" },
+    { role: "President", org: "Machaan (Dramatics Club)", dates: "Aug 2025 - Jul 2026" },
   ],
 
   awards: [
     "Technical Architect, DD Robocon IIITD Team 2026 (Qualified Round 1)",
-    "SMMC Qualifier 2025",
-    "INOI Qualifier 2022, 2023",
+    "SMMC Qualifier 2025, 26",
+    "INOI Qualifier 2022, 23",
   ],
 
   skills: [
     { label: "Expertise", items: ["Shader Development", "PBR", "Real-Time Rendering", "Volumetric Rendering"] },
     {
       label: "Languages",
-      items: ["C++", "C", "Python", "Go", "Zig", "Rust", "Java", "JavaScript/TypeScript", "SQL", "Bash", "Arm Assembly", "GLSL"],
+      items: ["Zig", "C++", "C", "Python", "Arm Assembly", "Rust", "GLSL", "Go", "Java", "JavaScript/TypeScript", "SQL", "Bash"],
     },
     {
       label: "Frameworks and Libraries",

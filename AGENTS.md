@@ -10,7 +10,7 @@ Multi-page Next.js 15 portfolio (App Router, React 19, TypeScript), statically e
 - `content/blog/*.mdx` — MDX posts with frontmatter
 - `public/` — resume PDF, project media, `.nojekyll`
 
-The resume PDF is `data/resume_latest_SEPT26.pdf`; it is published as `public/resume.pdf`. Keep the TS content and PDF in sync. The phone number in `data/resume.ts` is intentionally not rendered.
+The resume PDF is `data/resume_post_gh_rename.pdf`; it is published as `public/resume.pdf`. Keep the TS content and PDF in sync. The phone number in `data/resume.ts` is intentionally not rendered.
 
 ## Commands
 

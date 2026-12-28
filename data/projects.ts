@@ -220,7 +220,7 @@ export const projects: Project[] = [
       {
         title: "Overview",
         body: [
-          "The scene is a single procedural world: terrain, forests, bridges, and an infinite city generated from stochastic cell-based instancing. There are no imported meshes or baked textures. Every surface comes from an SDF.",
+          "The scene is a single procedural world: terrain, forests, bridges, and an infinite city generated from stochastic cell-based PCG for the HPG Student Competition 2026. There are no imported meshes or baked textures. Every surface comes from an SDF.",
           "On top of that world sits a physically based path tracer with five bounces of global illumination, GGX importance sampling, Russian roulette, refraction, volumetric fog, cloud rendering, and soft shadows.",
         ],
       },
@@ -228,7 +228,7 @@ export const projects: Project[] = [
         title: "Procedural world",
         bullets: [
           "SDF terrain with forests, bridges, and an endlessly repeating city grid.",
-          "Stochastic cell-based instancing keeps the city varied without storing a scene graph.",
+          "Stochastic cell-based PCG keeps the city varied without storing a scene graph.",
           "Hierarchical SDF levels of detail and bounding-volume culling skip expensive distance evaluations.",
           "Adaptive canopy detail and early-out ray marching keep the forest cheap at a distance.",
         ],
@@ -246,14 +246,13 @@ export const projects: Project[] = [
       {
         title: "Performance",
         body: [
-          "The optimizations together produced roughly a 10x framerate increase over the baseline. The final scene runs at about 11 FPS at 640x360 on an RTX 4050 with 100 steps, a 400-unit maximum distance, and a 0.005 surface-distance threshold.",
-          "It was entered into the HPG Student Competition 2026.",
+          "The optimizations together produced roughly a 10x framerate increase over the baseline. The final scene runs at about 11 FPS at 640x360 on an RTX 4050 Mobile with 100 steps, a 400-unit maximum distance, and a 0.005 surface-distance threshold.",
         ],
       },
     ],
     results: [
       { value: "5", label: "GI bounces" },
-      { value: "11 FPS", label: "at 640x360", note: "RTX 4050" },
+      { value: "11 FPS", label: "at 640x360", note: "RTX 4050 Mobile" },
       { value: "10x", label: "faster than baseline" },
       { value: "100", label: "march steps", note: "400-unit max distance" },
     ],
