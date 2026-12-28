@@ -11,7 +11,7 @@ export const site = {
   location: "New Delhi, India",
   availability: "Open to graphics and rendering work",
   links: {
-    github: "https://github.com/EvilCultist",
+    github: "https://github.com/EaSeaPC",
     linkedin: "https://www.linkedin.com/in/keshav-singh-743878333/",
   },
   resume: "/resume.pdf",

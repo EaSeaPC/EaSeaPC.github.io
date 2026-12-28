@@ -23,7 +23,7 @@ export const resume = {
   email: "keshav24300@iiitd.ac.in",
   phone: "9990099242", // not rendered by default
   links: {
-    github: "https://github.com/EvilCultist",
+    github: "https://github.com/EaSeaPC",
     linkedin: "https://www.linkedin.com/in/keshav-singh-743878333/",
   },
 
@@ -60,7 +60,7 @@ export const resume = {
       dates: "Jan 2026 - present",
       summary:
         "Blinn-Phong renderer in C++ on Vulkan 1.4. Loads glTF files with fastgltf, uses dynamic rendering, and has an ImGui interface for interaction and editing. Built from scratch around modern GPU pipeline management and explicit synchronization.",
-      links: [{ label: "GitHub", href: "https://github.com/EvilCultist/vkguide-cpp" }],
+      links: [{ label: "GitHub", href: "https://github.com/EaSeaPC/vkguide-cpp" }],
     },
     {
       title: "Urban Scene with Multi-Bounce Path Tracing",
@@ -87,7 +87,7 @@ export const resume = {
       dates: "Jan 2026 - Apr 2026",
       summary:
         "Semantic search over research papers using 1024-dimensional embeddings and MariaDB vector similarity search, returning conceptually relevant results beyond keyword matching.",
-      links: [{ label: "GitHub", href: "https://github.com/EvilCultist/RA" }],
+      links: [{ label: "GitHub", href: "https://github.com/EaSeaPC/RA" }],
     },
     {
       title: "3D Modelling Software",
@@ -96,7 +96,7 @@ export const resume = {
       summary:
         "Experimental 3D modelling tool inspired by Teddy. It creates models by interpolating between cross sections, using resampling and point correspondence. Dear ImGui drives the interface and OpenGL is the graphics API.",
       links: [
-        { label: "GitHub", href: "https://github.com/EvilCultist/3dModelEditor-OpenGL" },
+        { label: "GitHub", href: "https://github.com/EaSeaPC/3dModelEditor-OpenGL" },
       ],
     },
     {
@@ -108,7 +108,7 @@ export const resume = {
         "Matched multilingual free-form patient descriptions to a canonical symptom list, handling the ambiguity of natural language across languages against a constrained output schema.",
         "Built a full-stack system with a JS frontend and a Zig backend, with automated email dispatch of the completed intake form to the treating physician.",
       ],
-      links: [{ label: "GitHub", href: "https://github.com/EvilCultist/fakePA" }],
+      links: [{ label: "GitHub", href: "https://github.com/EaSeaPC/fakePA" }],
     },
     {
       title: "RV32I Assembler and Simulator",
@@ -118,7 +118,7 @@ export const resume = {
         "Built a two-stage assembler and simulator for the RV32I instruction set, encoding R, I, S, B, and J-type instructions (add, sub, slt, srl, or, and, lw, addi, jalr, sw, beq, bne, blt, jal) into 32-bit machine code per the RISC-V spec.",
         "Implemented register ABI name resolution (zero, ra, sp, t0-t2, s0/fp, s1) and instruction-specific opcode/funct3/funct7 encoding, then simulated execution to verify correctness against expected register and memory state.",
       ],
-      links: [{ label: "GitHub", href: "https://github.com/EvilCultist/rv32iAssembler" }],
+      links: [{ label: "GitHub", href: "https://github.com/EaSeaPC/rv32iAssembler" }],
     },
     {
       title: "ZigWasm",
@@ -126,7 +126,7 @@ export const resume = {
       dates: "Feb 2025 - Apr 2025",
       summary:
         "A sandbox for compiling Zig to WebAssembly and running it in the browser. Includes two Zig modules built for wasm32-freestanding: a minimal JS bridge demo and a checkerboard pixel renderer.",
-      links: [{ label: "GitHub", href: "https://github.com/EvilCultist/zig-wasm" }],
+      links: [{ label: "GitHub", href: "https://github.com/EaSeaPC/zig-wasm" }],
     },
   ] satisfies Entry[],
 

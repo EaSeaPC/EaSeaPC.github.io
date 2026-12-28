@@ -6,7 +6,7 @@ export function asset(path: string): string {
 }
 
 export const siteOrigin =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://evilcultist.github.io";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://easeapc.github.io";
 
 /** Absolute site URL including the base path, without a trailing slash. */
 export const siteUrl = `${siteOrigin}${basePath}`;

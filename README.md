@@ -104,7 +104,7 @@ Local production check with a project-site base path:
 
 ```sh
 NEXT_PUBLIC_BASE_PATH=/portfolio-next \
-NEXT_PUBLIC_SITE_URL=https://evilcultist.github.io \
+NEXT_PUBLIC_SITE_URL=https://easeapc.github.io \
 deno task build
 ```
 

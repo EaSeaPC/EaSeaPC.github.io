@@ -299,7 +299,7 @@ export const projects: Project[] = [
     ai: false,
     tech: ["Vulkan 1.4", "C++", "VkBootstrap", "VMA", "fastgltf", "Dear ImGui"],
     links: [
-      { label: "GitHub", href: "https://github.com/EvilCultist/vkguide-cpp", kind: "code" },
+      { label: "GitHub", href: "https://github.com/EaSeaPC/vkguide-cpp", kind: "code" },
     ],
     cover: {
       type: "image",
@@ -487,7 +487,7 @@ export const projects: Project[] = [
     team: true,
     tech: ["MariaDB 12", "Python", "Ollama", "SQL", "Vector Search"],
     links: [
-      { label: "GitHub", href: "https://github.com/EvilCultist/RA", kind: "code" },
+      { label: "GitHub", href: "https://github.com/EaSeaPC/RA", kind: "code" },
     ],
     cover: { type: "generated", variant: "vector", label: "1024-d" },
     media: [],
@@ -554,7 +554,7 @@ LIMIT 10;`,
     links: [
       {
         label: "GitHub",
-        href: "https://github.com/EvilCultist/3dModelEditor-OpenGL",
+        href: "https://github.com/EaSeaPC/3dModelEditor-OpenGL",
         kind: "code",
       },
     ],
@@ -709,7 +709,7 @@ cmake .. && make
     team: true,
     tech: ["Zig", "JavaScript", "HTML/CSS", "PostgreSQL", "Ollama"],
     links: [
-      { label: "GitHub", href: "https://github.com/EvilCultist/fakePA", kind: "code" },
+      { label: "GitHub", href: "https://github.com/EaSeaPC/fakePA", kind: "code" },
     ],
     cover: {
       type: "image",
@@ -779,7 +779,7 @@ cmake .. && make
     team: true,
     tech: ["Python", "RISC-V Assembly", "Computer Organization"],
     links: [
-      { label: "GitHub", href: "https://github.com/EvilCultist/rv32iAssembler", kind: "code" },
+      { label: "GitHub", href: "https://github.com/EaSeaPC/rv32iAssembler", kind: "code" },
     ],
     cover: { type: "generated", variant: "bits", label: "RV32I" },
     media: [],
@@ -847,7 +847,7 @@ beq x0, x0, 0`,
     ai: false,
     tech: ["Zig", "WebAssembly", "JavaScript", "Canvas"],
     links: [
-      { label: "GitHub", href: "https://github.com/EvilCultist/zig-wasm", kind: "code" },
+      { label: "GitHub", href: "https://github.com/EaSeaPC/zig-wasm", kind: "code" },
     ],
     cover: {
       type: "image",
