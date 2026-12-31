@@ -81,9 +81,8 @@ public/                    resume, media, .nojekyll
 - ZigWasm uses an actual checkerboard render produced by the compiled wasm
   module.
 - SlowGold uses cover art and screenshots from its itch.io page.
-- Vulkan Engine has three intentionally blank JPEG slots labelled `INSERT
-  PICTURE HERE`. Replace those files with real screenshots when available; the
-  page copy already points to the placeholders.
+- Vulkan Engine uses WebP renders for both the textured complex glTF scenes and
+  the Sponza courtyard views, alongside the earlier Suzanne and cube demos.
 - Semantic search and RV32I use generated UI covers because those repos do not
   include screenshots. Do not replace them with stock images or invented
   screenshots.

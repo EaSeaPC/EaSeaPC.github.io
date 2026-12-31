@@ -69,5 +69,5 @@ Target is GitHub Pages, so keep the site statically exportable:
 
 - Use mise-managed toolchains explicitly: `mise exec zig -- zig build`, `mise exec python -- python ...`, `mise exec cmake -- cmake ...`. Avoid bare `mise x`; with this mise config it activates and may install the full configured toolset.
 - Keep temporary clones, downloads, screenshots, and local preview servers inside the repo (for example `.repos/`, `.assets/`), and clean them up. Do not scan or write to parent directories or other project folders.
-- Do not invent screenshots. Missing media uses generated covers or clearly labelled placeholders. Vulkan Engine intentionally has blank JPEGs labelled `INSERT PICTURE HERE`; Semantic Search and RV32I intentionally use generated covers.
+- Do not invent screenshots. Missing media uses generated covers or clearly labelled placeholders. Semantic Search and RV32I intentionally use generated covers; Vulkan Engine uses real textured renders.
 - The phone number is private and must not be rendered.
