@@ -87,8 +87,8 @@ export const projects: Project[] = [
     ],
     cover: {
       type: "image",
-      src: "/projects/vulkan-engine/complex-scene-2.webp",
-      alt: "Textured complex glTF scene rendered in the Vulkan engine",
+      src: "/projects/vulkan-engine/frustum-culling.webp",
+      alt: "Textured scene rendered with frustum culling and draw sorting enabled",
     },
     media: [
       {
