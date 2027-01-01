@@ -60,7 +60,7 @@ export const resume = {
       dates: "Jan 2026 - present",
       summary:
         "Blinn-Phong renderer in C++ on Vulkan 1.4. Loads glTF files with fastgltf, uses dynamic rendering, and has an ImGui interface for interaction and editing. Built from scratch around modern GPU pipeline management and explicit synchronization.",
-      links: [{ label: "GitHub", href: "https://github.com/EaSeaPC/vkguide-cpp" }],
+      links: [{ label: "GitHub", href: "https://github.com/EaSeaPC/vulkanengine-cpp" }],
     },
     {
       title: "Urban Scene with Multi-Bounce Path Tracing",

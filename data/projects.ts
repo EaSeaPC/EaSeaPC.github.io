@@ -76,14 +76,14 @@ export const projects: Project[] = [
     title: "Vulkan Engine",
     subtitle: "A textured glTF renderer built on a from-scratch Vulkan engine.",
     summary:
-      "A from-scratch renderer that loads textured glTF scenes — from a reactor hall to the Sponza courtyard — uses dynamic rendering and synchronization2, and exposes camera, lighting, and debug controls through an editor UI.",
+      "A from-scratch renderer that loads textured glTF scenes — from a reactor hall to the Sponza courtyard — with frustum culling, sorted opaque draws, dynamic rendering, synchronization2, and an ImGui editor overlay.",
     dates: "Jan 2026 - present",
     year: "2026",
     category: "Graphics",
     ai: false,
     tech: ["Vulkan 1.4", "C++", "VkBootstrap", "VMA", "fastgltf", "stb_image", "Dear ImGui"],
     links: [
-      { label: "GitHub", href: "https://github.com/EaSeaPC/vkguide-cpp", kind: "code" },
+      { label: "GitHub", href: "https://github.com/EaSeaPC/vulkanengine-cpp", kind: "code" },
     ],
     cover: {
       type: "image",
@@ -91,6 +91,12 @@ export const projects: Project[] = [
       alt: "Textured complex glTF scene rendered in the Vulkan engine",
     },
     media: [
+      {
+        type: "image",
+        src: "/projects/vulkan-engine/frustum-culling.webp",
+        alt: "Textured scene rendered with frustum culling and draw sorting enabled",
+        caption: "Frustum culling and sorted opaque draws",
+      },
       {
         type: "image",
         src: "/projects/vulkan-engine/complex-scene-2.webp",
@@ -145,7 +151,7 @@ export const projects: Project[] = [
         title: "Overview",
         body: [
           "I built this engine to learn Vulkan by owning the whole frame instead of hiding it behind a rendering abstraction. The result is a textured glTF renderer with a real asset path, a compute background pass, and an ImGui layer for editing the scene at runtime.",
-          "Adding texture support and full-scene glTF loading unlocked much larger assets: the engine now draws detailed architectural and industrial scenes, including the Sponza courtyard, alongside the earlier Suzanne and cube demos.",
+          "Adding texture support and full-scene glTF loading unlocked much larger assets: the engine now draws detailed architectural and industrial scenes, including the Sponza courtyard, alongside the earlier Suzanne and cube demos. Per-surface frustum culling and basic draw sorting keep those scenes responsive, with live timing and draw statistics in ImGui.",
           "The codebase is deliberately explicit about synchronization, descriptor allocation, image layout transitions, and frame pacing. Those are the parts that are easy to hand-wave and hard to debug later.",
         ],
       },
@@ -168,6 +174,18 @@ export const projects: Project[] = [
         ],
       },
       {
+        title: "Frustum culling and draw sorting",
+        body: [
+          "Each glTF surface stores an axis-aligned bounding box computed from its vertex positions at load time. Every frame its eight corners are transformed into clip space against the view-projection matrix, and surfaces outside the frustum are dropped before draw commands are recorded.",
+          "Visible opaque draws are then sorted by material and index buffer to minimize pipeline, descriptor-set, and index-buffer rebinds. The draw loop tracks the last bound state and only rebinds what changed; transparent surfaces are drawn afterwards.",
+        ],
+        bullets: [
+          "Per-surface bounds (origin, extents, sphere radius) computed during glTF loading.",
+          "Opaque draws culled and sorted each frame, reducing redundant Vulkan state changes.",
+          "ImGui stats window reports frametime, mesh draw time, scene update time, draw calls, and triangle count.",
+        ],
+      },
+      {
         title: "Rendering",
         bullets: [
           "A compute shader writes the gradient/sky background into an offscreen image before the mesh pass.",
@@ -182,7 +200,7 @@ export const projects: Project[] = [
           "Mipmap generation, sRGB texture formats, and anisotropic filtering.",
           "Normal, occlusion, and metallic-roughness texture maps, plus complete alpha-mode handling.",
           "Shadow maps and clustered lighting.",
-          "glTF animation, GPU-driven culling, and indirect draws.",
+          "glTF animation, hierarchical and GPU-driven culling, and indirect draws.",
           "Move uploads to a dedicated copy queue and tighten the frame graph.",
         ],
       },
@@ -944,6 +962,7 @@ export const projectFlows: Record<string, string[]> = {
     "glTF + textures",
     "staged GPU upload",
     "scene graph",
+    "frustum cull + sort",
     "dynamic render pass",
     "ImGui controls",
   ],
